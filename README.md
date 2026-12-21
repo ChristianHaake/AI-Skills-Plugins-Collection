@@ -23,6 +23,11 @@ Agent-Skills (SKILL.md-Pakete) für Claude und andere Agenten.
 - [karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) – CLAUDE.md, Skill und Plugin mit vier Prinzipien gegen typische LLM-Codingfehler (vor dem Coden klären, einfach halten, gezielte Änderungen, überprüfbare Ziele); auch als Cursor-Regel.
 - [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) – Skill mit Design-Wissensbasis für UI/UX (79 Stile, 192 Farbpaletten, 74 Schriftpaarungen, 119 UX-Richtlinien, 22 Stacks); erzeugt per Suchskript (BM25) ein Design-System; für viele Agenten.
 - [unslop](https://github.com/heydamir/unslop) – Skill (`/unslop`, `$unslop`) für UI-Audits und schrittweises Redesign KI-generierter Oberflächen in neun Passes (Spacing bis Motion), optional mit Live-URL-Snapshot und Story-Video via Playwright und ffmpeg; Claude Code, Codex und Google Antigravity.
+- [last30days-skill](https://github.com/mvanhorn/last30days-skill) – Agent-Skill zur Recherche aktueller Diskussionen und Trends über Reddit, X, YouTube, TikTok, Hacker News, Polymarket und weitere Quellen; [Konfiguration](https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md).
+- [open-design](https://github.com/nexu-io/open-design) – Local-first Arbeitsbereich, in dem Teams und KI-Agenten gemeinsam Websites, Apps, Präsentationen, Bilder und Videos erstellen und überarbeiten.
+- [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) – Vorlage für parallele mobile App-Tests mit Claude-Code-Agenten auf iOS-Simulatoren und Android-Emulatoren in GitHub Actions.
+- [family-migration-story](https://github.com/f/family-migration-story) – Claude-Code-Skill, der aus einem Stammbaum einen Familiengeschichtsbericht und ein türkisch vertontes Migrationskartenvideo erstellt.
+- [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance-src) – Skill und Leitfäden, die Coding-Agents mit aktuellen Webentwicklungspraktiken versorgen.
 
 ## Plugins
 
@@ -31,6 +36,8 @@ Plugin-Bündel aus Skills, Befehlen, Hooks und Connectoren.
 - [obra/superpowers](https://github.com/obra/superpowers) – Skills-Framework und Methodik für Software-Entwicklung mit Agenten (Brainstorming, Plan, TDD, Subagenten, Code-Review); Claude Code, Codex, Cursor, Gemini CLI u.a.
 - [anthropics/financial-services](https://github.com/anthropics/financial-services) – Referenz-Agenten, Skills, Slash-Commands (`/dcf`, `/lbo`, `/comps`) und 12 MCP-Connectoren für Investmentbanking, Equity Research, Private Equity und Wealth Management; Cowork- und Claude-Code-Plugins.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) – Open-Source-Sammlung von elf fachspezifischen Plugin-Bündeln (Engineering, Data, Product, Legal, Finance u.a.) mit Skills, Slash-Commands und MCP-Connectoren für Claude Cowork und Claude Code.
+- [MacRemote](https://github.com/viticci/MacRemote) – macOS-App mit MCP-Server, die ausgewählte lokale CLIs und MCP-Server für KI-Agenten verfügbar macht.
+- [Sous Chef](https://github.com/tonbistudio/sous-chef) – Lokaler Videoeditor mit Hermes-Plugin für transkriptbasierten Schnitt, Schnittvorschläge und Videoexport.
 
 ## MCP-Server
 
@@ -38,9 +45,13 @@ MCP-Server, die Dienste und Daten an KI-Agenten anbinden.
 
 _Leer._
 
+- [Apple Frames CLI](https://github.com/viticci/frames-cli) – Kommandozeilenwerkzeug und MCP-Server zum Einrahmen von Screenshots und Bildschirmaufnahmen mit Apple-Geräterahmen.
+
 ## Tools & Frameworks
 
 Eigenständige Frameworks und CLIs für KI-Agenten, die weder Skill noch Plugin noch MCP-Server sind.
+
+- [OpenWorker](https://github.com/andrewyng/openworker) – Desktop-App für KI-gestützte Aufgaben und SDK zum Erstellen eigener Agentenanwendungen mit lokalen oder Cloud-Modellen.
 
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) – Python-Framework (LangGraph), in dem mehrere LLM-Agenten eine Handelsfirma simulieren (Analysten, Bull/Bear-Debatte, Trader, Risikomanagement); nur zu Forschungszwecken.
 - [agent-reach](https://github.com/Panniantong/agent-reach) – Python-CLI mit Skill, die Agenten Lese- und Suchzugriff auf Plattformen gibt (YouTube, GitHub, Bilibili, Reddit u.a.); nur lesend.
@@ -54,6 +65,13 @@ Eigenständige Frameworks und CLIs für KI-Agenten, die weder Skill noch Plugin 
 - [OpenSEO](https://github.com/every-app/open-seo) – Open-Source-SEO-Tool (Semrush-/Ahrefs-Alternative) mit MCP-Server und Agent-Skills für Keyword-Research, Rank-Tracking, Backlinks und Site-Audits; self-hosted via Docker oder Cloudflare, Daten pay-as-you-go über eigenen DataForSEO-Key.
 - [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) – Python-CLI mit optionalem Claude-Skill, die aus langen YouTube-Videos oder lokalen Videos per Transkription, LLM-Highlight-Erkennung und automatischem Zuschnitt vertikale Clips für Shorts, Reels und TikTok erzeugt.
 - [VideoLingo](https://github.com/Huanshere/VideoLingo) – Python-Anwendung mit Streamlit-UI und optionaler lokaler FastAPI zur Transkription, Untertitelübersetzung, Ausrichtung und optionalem Video-Dubbing; nutzt konfigurierbare LLM-, ASR- und TTS-Backends.
+- [tuimessenger](https://github.com/whyyor/tuimessenger) – Terminal-Chatclient für WhatsApp, Telegram, Slack, Instagram, Messenger und Signal über lokale Bridges.
+- [rust-anything](https://github.com/erkamyaman/rust-anything) – Werkzeug, das Anwendungen schrittweise nach Rust portiert und das Ergebnis in jedem Schritt mit dem Original vergleicht.
+- [GPUI Kit](https://gpui-kit.com/) – Komponenten und Werkzeuge zum Erstellen nativer Desktop-Anwendungen mit GPUI.
+- [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) – Python-Skript, das in deinem Auftrag Opt-out- und Löschanfragen an Datenbroker sendet.
+- [FreeVideo](https://github.com/FlashML-org/FreeVideo) – Lokale Videoerzeugung mit dem Modell MiniMax H3 und an die Hardware angepasster Beschleunigung.
+- [rea](https://github.com/morluto/rea) – Werkzeug zur Untersuchung von Software, vom Laufzeitverhalten bis zu nativen Binärdateien.
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) – selbstverbessernder KI-Agent mit Skills, persistentem Wissen, TUI und Desktop-Oberfläche; [Anleitung zur Analyse des Tokenverbrauchs](https://sharbel.com/articles/hermes-agent-token-usage).
 
 ## Schule
 
